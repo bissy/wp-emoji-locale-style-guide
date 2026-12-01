@@ -280,7 +280,8 @@ Rationale noted. All open to correction.
 | caption | 🖼️🔤 | text on an image |
 | background | 🌄 | |
 | publish | 🚀 | launching it. `📝 🚀✅` post published. ⚠️ no precedent found |
-| restore | ↩️ | |
+| restore | ♻️ | out of the trash; pairs with trash 🗑️. Was ↩️ until 2026-12-01 |
+| reply | 💬↩️ | follows the approved `Reply → 💬↩️`. Undo keeps ↩️ alone |
 | footer | 🔚 | END; pairs with header 🔝 (TOP) |
 | log out | 🚪 | the exit door. Was 🔚 until 2026-12-01, moved so 🔚 could be footer |
 | back | 🔙 | BACK |
@@ -295,6 +296,13 @@ Rationale noted. All open to correction.
 | grid | 🔲 | |
 | shadow | 🌑 | |
 | original | 🌱 | the original state |
+| label | 📛 | same as name; 🏷 is tag |
+| status | 🚦 | |
+| source | 🚰 | the tap a thing flows from |
+| group | 🧺 | a basket holding blocks |
+| logo | 🪧 | |
+| taxonomy | 🗂️🧬 | kind of classification |
+| hidden / failed / loading / number / position / detach / set / recent | 🙈 / ⛔️ / ⏳ / #️⃣ / 📍 / ✂️ / ➡️ / 🆕 | forms of words already decided |
 | selected / uploaded / added / display | ☑️ / 📤 / ➕ / 👁️ | forms of select, upload, add, view |
 | "No X found." | 🚫X 🔎 | `🚫📝 🔎` no posts found; `… 🗑️` adds "in Trash" |
 | "X updated / deleted / saved." | X 🔄✅ / 🗑️✅ / 💾✅ | `📝 🔄✅` post updated |
@@ -541,6 +549,7 @@ The batches completed so far are all in the mechanical, low-risk categories:
 | 29 | Icon labels and emoji reactions | 113 |
 | 30 | Sentence patterns: are you sure / not allowed / could not / Ved / not found | 74 |
 | 31 | Note, footer, embed, none, term, track, month, font, grid, shadow, original; log out moved to 🚪 | 148 |
+| 32 | Label, status, reply, source, group, logo, taxonomy, plus forms; restore moved to ♻️, previous → ◀️ | 91 |
 | 15 | Copy, paste, list, show, hide, manage: list moved to 🧾, plus labels | 34 |
 | 16 | All, after the poll | 19 |
 | 17 | Short sentences containing all | 24 |
