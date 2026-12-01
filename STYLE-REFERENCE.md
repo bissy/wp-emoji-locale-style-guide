@@ -281,6 +281,20 @@ Rationale noted. All open to correction.
 | background | 🌄 | |
 | publish | 🚀 | launching it. `📝 🚀✅` post published. ⚠️ no precedent found |
 | restore | ↩️ | |
+| footer | 🔚 | END; pairs with header 🔝 (TOP) |
+| log out | 🚪 | the exit door. Was 🔚 until 2026-12-01, moved so 🔚 could be footer |
+| back | 🔙 | BACK |
+| (reserved) | 🔜 | SOON: keep for "upcoming". 🔛 (ON!) is not used, since on is 🟢 |
+| note | 📌 | a pinned note (the Notes feature). Not 🗒️, which is content: `Note reopened` must not read as "content reopened" |
+| embed | 🪆 | nesting doll: something placed inside |
+| none | 🚫 | the negation prefix on its own; reads without English (🈚 was rejected, its Unicode name means "free of charge") |
+| term | 🏷🗂️ | tag + category, the two kinds of term |
+| track | 🎵 | |
+| month | 🗓️ | as in the weekday prefix |
+| font | 🅰️ | |
+| grid | 🔲 | |
+| shadow | 🌑 | |
+| original | 🌱 | the original state |
 | selected / uploaded / added / display | ☑️ / 📤 / ➕ / 👁️ | forms of select, upload, add, view |
 | "No X found." | 🚫X 🔎 | `🚫📝 🔎` no posts found; `… 🗑️` adds "in Trash" |
 | "X updated / deleted / saved." | X 🔄✅ / 🗑️✅ / 💾✅ | `📝 🔄✅` post updated |
@@ -526,6 +540,7 @@ The batches completed so far are all in the mechanical, low-risk categories:
 | 28 | RSS, results, avatar, button, excerpt, caption, background | 42 |
 | 29 | Icon labels and emoji reactions | 113 |
 | 30 | Sentence patterns: are you sure / not allowed / could not / Ved / not found | 74 |
+| 31 | Note, footer, embed, none, term, track, month, font, grid, shadow, original; log out moved to 🚪 | 148 |
 | 15 | Copy, paste, list, show, hide, manage: list moved to 🧾, plus labels | 34 |
 | 16 | All, after the poll | 19 |
 | 17 | Short sentences containing all | 24 |
