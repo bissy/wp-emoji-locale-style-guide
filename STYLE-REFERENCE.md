@@ -190,6 +190,19 @@ For sentences, aim for readability over completeness:
   decide the term first, then translate
 - **Use the patterns**: `🚫X 🔎` no X found, `X 🔄✅` X updated, `🚫🔑 X` no permission to X
 
+| Pattern | Emoji | Example |
+|---|---|---|
+| Are you sure you want to V X? | `❓VX` | `❓🗑️🎨` delete this theme? |
+| (Sorry,) you are not allowed to V X. | `🚫🔑 VX` | `🚫🔑 ✏️📝` edit posts |
+| Could not / Unable to / Failed to V X. | `⛔️ VX` | `⛔️ 📥🖼️` failed to load image |
+| X (successfully) Ved. | `X V✅` | `📝 🚀✅` post published |
+| X not found. | `X 🚫🔎` | `🎨 🚫🔎` theme not found |
+| No X selected. | `🚫X☑️` | |
+
+**Icon labels** (`icon label`, `icon keyword`, `emoji reaction` contexts) name what the icon looks like,
+so they take the emoji that looks the same (`Heart → ❤️`, `Rocket → 🚀`, `Chevron Down → 🔽`),
+even where §3 gives the word another meaning.
+
 ## 3. Additions beyond the glossary
 
 Rationale noted. All open to correction.
@@ -266,6 +279,8 @@ Rationale noted. All open to correction.
 | excerpt | ✂️🗒️ | content cut short |
 | caption | 🖼️🔤 | text on an image |
 | background | 🌄 | |
+| publish | 🚀 | launching it. `📝 🚀✅` post published. ⚠️ no precedent found |
+| restore | ↩️ | |
 | selected / uploaded / added / display | ☑️ / 📤 / ➕ / 👁️ | forms of select, upload, add, view |
 | "No X found." | 🚫X 🔎 | `🚫📝 🔎` no posts found; `… 🗑️` adds "in Trash" |
 | "X updated / deleted / saved." | X 🔄✅ / 🗑️✅ / 💾✅ | `📝 🔄✅` post updated |
@@ -509,6 +524,8 @@ The batches completed so far are all in the mechanical, low-risk categories:
 | 26 | Invalid, description, header, HTML, table, gallery, format | 80 |
 | 27 | ID | 19 |
 | 28 | RSS, results, avatar, button, excerpt, caption, background | 42 |
+| 29 | Icon labels and emoji reactions | 113 |
+| 30 | Sentence patterns: are you sure / not allowed / could not / Ved / not found | 74 |
 | 15 | Copy, paste, list, show, hide, manage: list moved to 🧾, plus labels | 34 |
 | 16 | All, after the poll | 19 |
 | 17 | Short sentences containing all | 24 |
