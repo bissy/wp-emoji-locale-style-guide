@@ -199,6 +199,11 @@ For sentences, aim for readability over completeness:
 | X not found. | `X 🚫🔎` | `🎨 🚫🔎` theme not found |
 | No X selected. | `🚫X☑️` | |
 
+**Placeholders and plurals.** `%s`, `%d` and `%1$s` stay where English puts them, with a space
+on each side (`%s 💬` %s comment, `✏️ %s` edit %s). `of` between two placeholders becomes `/`
+(`📄 %1$d / %2$d` page 1 of 5). The locale has one plural form, so a plural string gets one
+translation with no doubling (`%s 💬` for both "%s comment" and "%s comments").
+
 **Icon labels** (`icon label`, `icon keyword`, `emoji reaction` contexts) name what the icon looks like,
 so they take the emoji that looks the same (`Heart → ❤️`, `Rocket → 🚀`, `Chevron Down → 🔽`),
 even where §3 gives the word another meaning.
@@ -547,6 +552,7 @@ The batches completed so far are all in the mechanical, low-risk categories:
 | 1 | Date and time format strings (copied verbatim, including 4 with non-breaking spaces) | 20 |
 | 2 | URLs (32 verbatim, 1 localized to `emoji.wordpress.org`) | 33 |
 | 34 | Row, column, align, border, width, preset, poetry, submenu, plus forms | 84 |
+| 35 | Short strings with placeholders, plurals, and verb forms (found, removed, updated…) | 114 |
 | 3 | Strings that break things if translated (HTML entities, numeric config values, tag delimiter, search stopwords, font preview string) | 16 |
 | 4 | Language names → flags | 14 |
 | 5 | Fixes to already-approved strings: `on`/`off` config literals that had emoji in them, four month names with malformed keycaps | 6 |
