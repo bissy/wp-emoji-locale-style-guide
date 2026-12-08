@@ -302,6 +302,22 @@ Rationale noted. All open to correction.
 | group | 🧺 | a basket holding blocks |
 | logo | 🪧 | |
 | taxonomy | 🗂️🧬 | kind of classification |
+| library | 📚 | `🎶📚` media library |
+| more | 🔽 | "show more"; the same look as the Chevron Down icon |
+| available | 🆗 | kept apart from invalid 🚫✅ |
+| gradient | 🌅 | not 🌈, which is color: "The gradient replaces the text color" must stay readable |
+| tagline | 💭 | the site's one-liner |
+| cover | 🏞️ | full-bleed picture |
+| crop | ✂️🖼️ | ✂️ alone is detach |
+| row / column | ↔️ / ↕️ | table rows and columns, Row and Columns blocks. Aspect ratios always carry digits, so they stay apart |
+| align | direction | no emoji of its own: `⬅️` left, `➡️` right, `⏺️` center/middle, `⬆️` top, `⬇️` bottom. `🔤⬅️` align text left |
+| border | 🔳 | |
+| width | ↔️📏 | |
+| preset | 🍱 | a ready-made set |
+| poetry | 📜 | the Poetry (formerly Verse) block |
+| submenu | 🍔🔽 | |
+| installed / download / unknown / current | 📥 / 📥 / ❓ / 📍 | |
+| error / right / go / write / arrow / pagination | ⛔️ / ➡️ / ➡️ / ✏️ / ➡️ / 📄#️⃣ | forms of words already decided |
 | hidden / failed / loading / number / position / detach / set / recent | 🙈 / ⛔️ / ⏳ / #️⃣ / 📍 / ✂️ / ➡️ / 🆕 | forms of words already decided |
 | selected / uploaded / added / display | ☑️ / 📤 / ➕ / 👁️ | forms of select, upload, add, view |
 | "No X found." | 🚫X 🔎 | `🚫📝 🔎` no posts found; `… 🗑️` adds "in Trash" |
@@ -530,6 +546,7 @@ The batches completed so far are all in the mechanical, low-risk categories:
 |---|---|---|
 | 1 | Date and time format strings (copied verbatim, including 4 with non-breaking spaces) | 20 |
 | 2 | URLs (32 verbatim, 1 localized to `emoji.wordpress.org`) | 33 |
+| 34 | Row, column, align, border, width, preset, poetry, submenu, plus forms | 84 |
 | 3 | Strings that break things if translated (HTML entities, numeric config values, tag delimiter, search stopwords, font preview string) | 16 |
 | 4 | Language names → flags | 14 |
 | 5 | Fixes to already-approved strings: `on`/`off` config literals that had emoji in them, four month names with malformed keycaps | 6 |
@@ -550,6 +567,7 @@ The batches completed so far are all in the mechanical, low-risk categories:
 | 30 | Sentence patterns: are you sure / not allowed / could not / Ved / not found | 74 |
 | 31 | Note, footer, embed, none, term, track, month, font, grid, shadow, original; log out moved to 🚪 | 148 |
 | 32 | Label, status, reply, source, group, logo, taxonomy, plus forms; restore moved to ♻️, previous → ◀️ | 91 |
+| 33 | Library, more, available, gradient, tagline, cover, crop, plus forms | 53 |
 | 15 | Copy, paste, list, show, hide, manage: list moved to 🧾, plus labels | 34 |
 | 16 | All, after the poll | 19 |
 | 17 | Short sentences containing all | 24 |
