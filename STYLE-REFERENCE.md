@@ -322,6 +322,13 @@ Rationale noted. All open to correction.
 | poetry | 📜 | the Poetry (formerly Verse) block |
 | submenu | 🍔🔽 | |
 | installed / download / unknown / current | 📥 / 📥 / ❓ / 📍 | |
+| second | ⏱️ | stopwatch |
+| minute | 🕐 | clock hand |
+| hour | ⌛ | hour-glass |
+| day | ☀️ | one sunrise. Weekdays carry the 🗓️ prefix, so `🗓️☀️` Sunday stays apart |
+| week | 7️⃣☀️ | seven days |
+| year | 🎆 | New Year fireworks |
+| ago | ⏪ | rewind. `%s ⏪` %s ago |
 | error / right / go / write / arrow / pagination | ⛔️ / ➡️ / ➡️ / ✏️ / ➡️ / 📄#️⃣ | forms of words already decided |
 | hidden / failed / loading / number / position / detach / set / recent | 🙈 / ⛔️ / ⏳ / #️⃣ / 📍 / ✂️ / ➡️ / 🆕 | forms of words already decided |
 | selected / uploaded / added / display | ☑️ / 📤 / ➕ / 👁️ | forms of select, upload, add, view |
@@ -553,6 +560,7 @@ The batches completed so far are all in the mechanical, low-risk categories:
 | 2 | URLs (32 verbatim, 1 localized to `emoji.wordpress.org`) | 33 |
 | 34 | Row, column, align, border, width, preset, poetry, submenu, plus forms | 84 |
 | 35 | Short strings with placeholders, plurals, and verb forms (found, removed, updated…) | 114 |
+| 36 | Time units | 32 |
 | 3 | Strings that break things if translated (HTML entities, numeric config values, tag delimiter, search stopwords, font preview string) | 16 |
 | 4 | Language names → flags | 14 |
 | 5 | Fixes to already-approved strings: `on`/`off` config literals that had emoji in them, four month names with malformed keycaps | 6 |
